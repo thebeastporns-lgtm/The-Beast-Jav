@@ -23,7 +23,7 @@ BOT_TOKEN = os.getenv("BOT_TOKEN", "9076730491:AAFQWN1gPvlJx6XDcmOwkztDjNuLKBukc
 PRIVATE_STORAGE_ID = int(os.getenv("PRIVATE_STORAGE_ID", "-1005937768323"))
 BANNER_IMAGE = os.getenv(
     "BANNER_IMAGE",
-    "AgACAgUAAxkBAAMDan7onZs6va2oc5n5hz3eiVgVHl0AAnYSaxsr-PlXhID1PbDIDc0BAAMCAAN5AAM9BA",
+    "AgACAgUAAyEFAAMBYesngwADBGslAhV2rnhGI0Mqjk08FoVsDf9TAAKZFmsbHPwpVYX70L6awjpmAQADAgADeQADPQQ",
 )
 
 # True = Forward / Save ပိတ် (protect), False = Forward / Save ဖွင့်
