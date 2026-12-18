@@ -76,9 +76,10 @@ async def check_membership(user_id: int, context: ContextTypes.DEFAULT_TYPE) -> 
                 user_id=user_id,
             )
             if member.status not in ("member", "administrator", "creator"):
+                logger.info("User %s not in channel %s (status=%s)", user_id, channel["id"], member.status)
                 return False
-        except BadRequest:
-            logger.error("Bot is not admin or invalid channel ID: %s", channel["id"])
+        except BadRequest as exc:
+            logger.error("Bot is not admin or invalid channel ID %s: %s", channel["id"], exc)
             return False
         except Exception as exc:
             logger.warning("Membership check failed for %s: %s", channel["id"], exc)
